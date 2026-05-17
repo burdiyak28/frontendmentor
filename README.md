@@ -1,2 +1,0 @@
-# frontendmentor
-co nebud
